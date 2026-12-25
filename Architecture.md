@@ -22,3 +22,5 @@ product photo -> gemma3:4b -> JSON -------+-> prompt -> qwen2.5:7b -> JSON -> 5 
 | `cli/`, `web/` | Commands; Gradio app with one module per view |
 
 Models, sampling options, length limits and forbidden phrases live in [`config.yaml`](https://github.com/dawidolko/MarketingCreator-LLM-Python/blob/main/config.yaml).
+
+![Parameters view: two temperatures compared side by side with style measures, above the table of every Ollama parameter](https://raw.githubusercontent.com/dawidolko/MarketingCreator-LLM-Python/main/docs/screenshots/05_parameters.png)
